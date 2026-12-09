@@ -17,16 +17,19 @@ const (
 	RegionAfCasablanca1 Region = "af-casablanca-1"
 	RegionAfJohannesburg1 Region = "af-johannesburg-1"
 	RegionAfNairobi1 Region = "af-nairobi-1"
+	RegionAfSettat1 Region = "af-settat-1"
 	RegionApBatam1 Region = "ap-batam-1"
 	RegionApChennai1 Region = "ap-chennai-1"
 	RegionApChuncheon1 Region = "ap-chuncheon-1"
 	RegionApDelhi1 Region = "ap-delhi-1"
 	RegionApHyderabad1 Region = "ap-hyderabad-1"
+	RegionApKualalumpur1 Region = "ap-kualalumpur-1"
 	RegionApKulai1 Region = "ap-kulai-1"
 	RegionApKulai2 Region = "ap-kulai-2"
 	RegionApMelbourne1 Region = "ap-melbourne-1"
 	RegionApMumbai1 Region = "ap-mumbai-1"
 	RegionApOsaka1 Region = "ap-osaka-1"
+	RegionApPathumthani2 Region = "ap-pathumthani-2"
 	RegionApSeoul1 Region = "ap-seoul-1"
 	RegionApSingapore1 Region = "ap-singapore-1"
 	RegionApSingapore2 Region = "ap-singapore-2"
@@ -61,12 +64,14 @@ const (
 	RegionUkCardiff1 Region = "uk-cardiff-1"
 	RegionUkLondon1 Region = "uk-london-1"
 	RegionUsAbilene1 Region = "us-abilene-1"
+	RegionUsAbilene2 Region = "us-abilene-2"
 	RegionUsAshburn1 Region = "us-ashburn-1"
 	RegionUsBoardman1 Region = "us-boardman-1"
 	RegionUsChicago1 Region = "us-chicago-1"
 	RegionUsColumbus1 Region = "us-columbus-1"
 	RegionUsDallas1 Region = "us-dallas-1"
 	RegionUsDesmoines1 Region = "us-desmoines-1"
+	RegionUsFargo1 Region = "us-fargo-1"
 	RegionUsLenexa1 Region = "us-lenexa-1"
 	RegionUsPhoenix1 Region = "us-phoenix-1"
 	RegionUsQuincy1 Region = "us-quincy-1"
@@ -119,7 +124,11 @@ const (
 	RegionApMitaka1 Region = "ap-mitaka-1"
 	RegionEuBudapest1 Region = "eu-budapest-1"
 	RegionSaRiodejaneiro1 Region = "sa-riodejaneiro-1"
+	RegionSaSaopaulo2 Region = "sa-saopaulo-2"
+	RegionSaCharlieville2 Region = "sa-charlieville-2"
+	RegionSaNassau1 Region = "sa-nassau-1"
 	RegionSaBelenzinho1 Region = "sa-belenzinho-1"
+	RegionSaBuenosaires2 Region = "sa-buenosaires-2"
 	RegionSaSaopaulo3 Region = "sa-saopaulo-3"
 	RegionApEastosaka1 Region = "ap-eastosaka-1"
 	RegionApWesttokyo1 Region = "ap-westtokyo-1"
@@ -128,6 +137,7 @@ const (
 	RegionUsTukwila5 Region = "us-tukwila-5"
 	RegionUsTukwila6 Region = "us-tukwila-6"
 	RegionUsTukwila7 Region = "us-tukwila-7"
+	RegionApKyushu1 Region = "ap-kyushu-1"
 	RegionApTokyo2 Region = "ap-tokyo-2"
 	RegionApOlympic2 Region = "ap-olympic-2"
 	RegionUsGovAshburn1 Region = "us-gov-ashburn-1"
@@ -204,6 +214,7 @@ var realm = map[string]string{
 	"oc50": "opencanvas.jp",
 	"oc51": "oraclecloud51.com",
 	"oc52": "oraclecloud52.com",
+	"oc53": "oraclecloud53.com",
 	"oc54": "portalclarocco.com.br",
 	"oc55": "svcl.jp",
 	"oc57": "eonecloud.com",
@@ -224,16 +235,19 @@ var regionRealm = map[Region]string{
 	RegionAfCasablanca1: "oc1",
 	RegionAfJohannesburg1: "oc1",
 	RegionAfNairobi1: "oc1",
+	RegionAfSettat1: "oc1",
 	RegionApBatam1: "oc1",
 	RegionApChennai1: "oc1",
 	RegionApChuncheon1: "oc1",
 	RegionApDelhi1: "oc1",
 	RegionApHyderabad1: "oc1",
+	RegionApKualalumpur1: "oc1",
 	RegionApKulai1: "oc1",
 	RegionApKulai2: "oc1",
 	RegionApMelbourne1: "oc1",
 	RegionApMumbai1: "oc1",
 	RegionApOsaka1: "oc1",
+	RegionApPathumthani2: "oc1",
 	RegionApSeoul1: "oc1",
 	RegionApSingapore1: "oc1",
 	RegionApSingapore2: "oc1",
@@ -268,12 +282,14 @@ var regionRealm = map[Region]string{
 	RegionUkCardiff1: "oc1",
 	RegionUkLondon1: "oc1",
 	RegionUsAbilene1: "oc1",
+	RegionUsAbilene2: "oc1",
 	RegionUsAshburn1: "oc1",
 	RegionUsBoardman1: "oc1",
 	RegionUsChicago1: "oc1",
 	RegionUsColumbus1: "oc1",
 	RegionUsDallas1: "oc1",
 	RegionUsDesmoines1: "oc1",
+	RegionUsFargo1: "oc1",
 	RegionUsLenexa1: "oc1",
 	RegionUsPhoenix1: "oc1",
 	RegionUsQuincy1: "oc1",
@@ -358,7 +374,11 @@ var regionRealm = map[Region]string{
 	RegionApMitaka1: "oc50",
 	RegionEuBudapest1: "oc51",
 	RegionSaRiodejaneiro1: "oc52",
+	RegionSaSaopaulo2: "oc52",
+	RegionSaCharlieville2: "oc53",
+	RegionSaNassau1: "oc53",
 	RegionSaBelenzinho1: "oc54",
+	RegionSaBuenosaires2: "oc54",
 	RegionSaSaopaulo3: "oc54",
 	RegionApEastosaka1: "oc55",
 	RegionApWesttokyo1: "oc55",
@@ -367,6 +387,7 @@ var regionRealm = map[Region]string{
 	RegionUsTukwila5: "oc60",
 	RegionUsTukwila6: "oc61",
 	RegionUsTukwila7: "oc62",
+	RegionApKyushu1: "oc64",
 	RegionApTokyo2: "oc64",
 	RegionApOlympic2: "oc88",
 }
@@ -378,16 +399,19 @@ var shortNameRegion = map[string]Region{
 	"lej": RegionAfCasablanca1,
 	"jnb": RegionAfJohannesburg1,
 	"kxt": RegionAfNairobi1,
+	"mua": RegionAfSettat1,
 	"hsg": RegionApBatam1,
 	"des": RegionApChennai1,
 	"yny": RegionApChuncheon1,
 	"onm": RegionApDelhi1,
 	"hyd": RegionApHyderabad1,
+	"jbz": RegionApKualalumpur1,
 	"fyv": RegionApKulai1,
 	"jbp": RegionApKulai2,
 	"mel": RegionApMelbourne1,
 	"bom": RegionApMumbai1,
 	"kix": RegionApOsaka1,
+	"jdg": RegionApPathumthani2,
 	"icn": RegionApSeoul1,
 	"sin": RegionApSingapore1,
 	"xsp": RegionApSingapore2,
@@ -422,12 +446,14 @@ var shortNameRegion = map[string]Region{
 	"cwl": RegionUkCardiff1,
 	"lhr": RegionUkLondon1,
 	"abl": RegionUsAbilene1,
+	"jcn": RegionUsAbilene2,
 	"iad": RegionUsAshburn1,
 	"nhj": RegionUsBoardman1,
 	"ord": RegionUsChicago1,
 	"vkz": RegionUsColumbus1,
 	"dfw": RegionUsDallas1,
 	"kqq": RegionUsDesmoines1,
+	"hzz": RegionUsFargo1,
 	"lxo": RegionUsLenexa1,
 	"phx": RegionUsPhoenix1,
 	"eem": RegionUsQuincy1,
@@ -512,7 +538,11 @@ var shortNameRegion = map[string]Region{
 	"mfq": RegionApMitaka1,
 	"jsk": RegionEuBudapest1,
 	"hnw": RegionSaRiodejaneiro1,
+	"shh": RegionSaSaopaulo2,
+	"pzn": RegionSaCharlieville2,
+	"rto": RegionSaNassau1,
 	"trx": RegionSaBelenzinho1,
+	"afh": RegionSaBuenosaires2,
 	"lmp": RegionSaSaopaulo3,
 	"dqf": RegionApEastosaka1,
 	"zwe": RegionApWesttokyo1,
@@ -521,6 +551,7 @@ var shortNameRegion = map[string]Region{
 	"xad": RegionUsTukwila5,
 	"xab": RegionUsTukwila6,
 	"xac": RegionUsTukwila7,
+	"jcz": RegionApKyushu1,
 	"jcu": RegionApTokyo2,
 	"jdx": RegionApOlympic2,
 }
